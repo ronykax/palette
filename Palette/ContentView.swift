@@ -4,21 +4,28 @@ struct ContentView: View {
     @State private var searchText = ""
 
     var body: some View {
-        VStack(spacing: 8) {
-            TextField("Search for commands", text: $searchText)
-                .textFieldStyle(.plain)
-                .padding(.all, 16)
+        VStack(spacing: 0) {
+            SearchBarView(text: $searchText)
+            
+            Divider()
+                .padding(.horizontal, 16)
 
             ScrollView {
-                LazyVStack(alignment: .leading, spacing: 6) {
-                    ForEach(0..<50, id: \.self) { _ in
-                        Text("Hello, World")
-                            .frame(maxWidth: .infinity, alignment: .leading)
+                LazyVStack(alignment: .leading, spacing: 0) {
+                    ForEach(Array(builtInCommands.enumerated()), id: \.offset) { _, command in
+                        Button(action: command.action) {
+                            CommandRowView(name: command.name)
+                        }
+                        .buttonStyle(.plain)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                     }
                 }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.all, 8)
             }
+            .frame(maxWidth: .infinity)
         }
-        .padding(.all, 0)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
