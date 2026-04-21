@@ -1,0 +1,16 @@
+{
+  "source": "/Users/rony/Projects/Palette/Palette/SearchBarView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Search for commands",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 13
+        }
+      }
+    ]
+  },
+  "version": 1
+}

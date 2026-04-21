@@ -1,0 +1,189 @@
+{
+  "" : {
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Palette-primary.dia",
+    "emit-module-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Palette-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Palette-primary-emit-module.dia",
+    "pch" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Palette-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Palette-primary.swiftdeps"
+  },
+  "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/BuiltInCommands.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/BuiltInCommands~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Command.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/Command~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/CommandRowView.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRowView~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/ContentView.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Runtime/CommandRuntimeTransport.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandRuntimeTransport~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Runtime/HostBridge.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/HostBridge~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Runtime/InProcessJavaScriptRuntimeTransport.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/InProcessJavaScriptRuntimeTransport~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Runtime/JavaScriptCoreRunner.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/JavaScriptCoreRunner~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Runtime/RuntimeHost.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeHost~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Runtime/RuntimeProtocol.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/RuntimeProtocol~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Views/CommandChatView.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandChatView~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Views/CommandGridView.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandGridView~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Views/CommandListView.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandListView~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Views/CommandPayloadRenderer.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandPayloadRenderer~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/Features/Views/CommandViewPayload.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/CommandViewPayload~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/PaletteApp.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/PaletteApp~partial.swiftmodule"
+  },
+  "/Users/rony/Projects/Palette/Palette/SearchBarView.swift" : {
+    "const-values" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView.swiftconstvalues",
+    "dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView.d",
+    "diagnostics" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView.dia",
+    "index-unit-output-path" : "/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView.o",
+    "llvm-bc" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView.bc",
+    "object" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView.o",
+    "swift-dependencies" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView.swiftdeps",
+    "swiftmodule" : "/Users/rony/Projects/Palette/.DerivedDataLocal/Build/Intermediates.noindex/Palette.build/Debug/Palette.build/Objects-normal/arm64/SearchBarView~partial.swiftmodule"
+  }
+}

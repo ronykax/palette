@@ -1,0 +1,24 @@
+{
+  "source": "/Users/rony/Projects/Palette/Palette/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Running command...",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 51
+        }
+      }
+    ]
+  },
+  "version": 1
+}
