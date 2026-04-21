@@ -5,7 +5,7 @@ struct PaletteApp: App {
     var body: some Scene {
         MenuBarExtra("Palette", systemImage: "globe") {
             ContentView()
-                .frame(width: 380, height: 320)
+                .frame(width: 376, height: 276)
         }
         .menuBarExtraStyle(.window)
 
