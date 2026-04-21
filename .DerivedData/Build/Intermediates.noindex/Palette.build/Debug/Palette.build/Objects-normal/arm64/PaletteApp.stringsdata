@@ -1,0 +1,24 @@
+{
+  "source": "/Users/rony/Projects/Palette/Palette/PaletteApp.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Palette",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 6
+        }
+      },
+      {
+        "comment": "",
+        "key": "Palette Settings",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 13
+        }
+      }
+    ]
+  },
+  "version": 1
+}
